@@ -5,10 +5,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>Прекращение работы сервиса code.opensuse.org | iHADtoinstalllinux</title>
-<meta name="keywords" content="code, opensuse, org" />
-<meta name="description" content="Разработчики проекта openSUSE объявили о решении закрыть хостинг кода code.opensuse.org. Остановка работы code.opensuse.org намечена на 7 декабря. В качестве причин названо отсутствие активных сопровождающих и бесполезность сервиса для сообщества из-за проблем со стабильностью и безопасностью. Сервис code.opensuse.org построен на платформе Pagure, от использования которой в прошлом году отказался проект Fedora, после чего разработка платформы практические остановилась.
-https://www.opennet.ru/opennews/art.shtml?num=66796">
+<title>Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA | iHADtoinstalllinux</title>
+<meta name="keywords" content="nvdriver, Rust, GPU, NVIDIA" />
+<meta name="description" content="Для ядра Linux подготовлена первая версия открытого драйвера nvdriver для GPU NVIDIA, созданного на языке Rust с использованием AI-инструментов и методологии чистой комнаты. Драйвер позволяет использовать немодифицированные компоненты, выполняемые в пользовательском пространстве и завязанные на проприетарный драйвер NVIDIA, такие как CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi и NVENC/NVDEC, а также работать совместно с модулями ядра nvidia-uvm.ko, nvidia-modeset.ko и nvidia-drm.ko. Поддерживаются как старые семейства видеокарт (Maxwell, Pascal, Volta), так и современные видеокарты, оснащённые GSP-прошивками (Turing, Ampere, Hopper, Ada Lovelace, Blackwell, Rubin).">
 <meta name="author" content="ihadtoinstalllinux">
 <link rel="canonical" href="https://ihadtoinstalllinux.github.io/posts/news/" />
 <link crossorigin="anonymous" href="/assets/css/stylesheet.min.c88963fe2d79462000fd0fb1b3737783c32855d340583e4523343f8735c787f0.css" integrity="sha256-yIlj/i15RiAA/Q&#43;xs3N3g8MoVdNAWD5FIzQ/hzXHh/A=" rel="preload stylesheet" as="style">
@@ -58,18 +57,16 @@ https://www.opennet.ru/opennews/art.shtml?num=66796">
         }
 
     </style>
-</noscript><meta property="og:title" content="Прекращение работы сервиса code.opensuse.org" />
-<meta property="og:description" content="Разработчики проекта openSUSE объявили о решении закрыть хостинг кода code.opensuse.org. Остановка работы code.opensuse.org намечена на 7 декабря. В качестве причин названо отсутствие активных сопровождающих и бесполезность сервиса для сообщества из-за проблем со стабильностью и безопасностью. Сервис code.opensuse.org построен на платформе Pagure, от использования которой в прошлом году отказался проект Fedora, после чего разработка платформы практические остановилась.
-https://www.opennet.ru/opennews/art.shtml?num=66796" />
+</noscript><meta property="og:title" content="Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA" />
+<meta property="og:description" content="Для ядра Linux подготовлена первая версия открытого драйвера nvdriver для GPU NVIDIA, созданного на языке Rust с использованием AI-инструментов и методологии чистой комнаты. Драйвер позволяет использовать немодифицированные компоненты, выполняемые в пользовательском пространстве и завязанные на проприетарный драйвер NVIDIA, такие как CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi и NVENC/NVDEC, а также работать совместно с модулями ядра nvidia-uvm.ko, nvidia-modeset.ko и nvidia-drm.ko. Поддерживаются как старые семейства видеокарт (Maxwell, Pascal, Volta), так и современные видеокарты, оснащённые GSP-прошивками (Turing, Ampere, Hopper, Ada Lovelace, Blackwell, Rubin)." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://ihadtoinstalllinux.github.io/posts/news/" /><meta property="article:section" content="posts" />
-<meta property="article:published_time" content="2026-11-30T22:37:48&#43;05:00" />
-<meta property="article:modified_time" content="2026-11-30T22:37:48&#43;05:00" />
+<meta property="article:published_time" content="2026-11-30T23:37:57&#43;05:00" />
+<meta property="article:modified_time" content="2026-11-30T23:37:57&#43;05:00" />
 
 <meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Прекращение работы сервиса code.opensuse.org"/>
-<meta name="twitter:description" content="Разработчики проекта openSUSE объявили о решении закрыть хостинг кода code.opensuse.org. Остановка работы code.opensuse.org намечена на 7 декабря. В качестве причин названо отсутствие активных сопровождающих и бесполезность сервиса для сообщества из-за проблем со стабильностью и безопасностью. Сервис code.opensuse.org построен на платформе Pagure, от использования которой в прошлом году отказался проект Fedora, после чего разработка платформы практические остановилась.
-https://www.opennet.ru/opennews/art.shtml?num=66796"/>
+<meta name="twitter:title" content="Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA"/>
+<meta name="twitter:description" content="Для ядра Linux подготовлена первая версия открытого драйвера nvdriver для GPU NVIDIA, созданного на языке Rust с использованием AI-инструментов и методологии чистой комнаты. Драйвер позволяет использовать немодифицированные компоненты, выполняемые в пользовательском пространстве и завязанные на проприетарный драйвер NVIDIA, такие как CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi и NVENC/NVDEC, а также работать совместно с модулями ядра nvidia-uvm.ko, nvidia-modeset.ko и nvidia-drm.ko. Поддерживаются как старые семейства видеокарт (Maxwell, Pascal, Volta), так и современные видеокарты, оснащённые GSP-прошивками (Turing, Ampere, Hopper, Ada Lovelace, Blackwell, Rubin)."/>
 
 
 <script type="application/ld+json">
@@ -86,7 +83,7 @@ https://www.opennet.ru/opennews/art.shtml?num=66796"/>
     {
       "@type": "ListItem",
       "position":  2 ,
-      "name": "Прекращение работы сервиса code.opensuse.org",
+      "name": "Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA",
       "item": "https://ihadtoinstalllinux.github.io/posts/news/"
     }
   ]
@@ -96,17 +93,17 @@ https://www.opennet.ru/opennews/art.shtml?num=66796"/>
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Прекращение работы сервиса code.opensuse.org",
-  "name": "Прекращение работы сервиса code.opensuse.org",
-  "description": "Разработчики проекта openSUSE объявили о решении закрыть хостинг кода code.opensuse.org. Остановка работы code.opensuse.org намечена на 7 декабря. В качестве причин названо отсутствие активных сопровождающих и бесполезность сервиса для сообщества из-за проблем со стабильностью и безопасностью. Сервис code.opensuse.org построен на платформе Pagure, от использования которой в прошлом году отказался проект Fedora, после чего разработка платформы практические остановилась.\nhttps://www.opennet.ru/opennews/art.shtml?num=66796",
+  "headline": "Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA",
+  "name": "Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA",
+  "description": "Для ядра Linux подготовлена первая версия открытого драйвера nvdriver для GPU NVIDIA, созданного на языке Rust с использованием AI-инструментов и методологии чистой комнаты. Драйвер позволяет использовать немодифицированные компоненты, выполняемые в пользовательском пространстве и завязанные на проприетарный драйвер NVIDIA, такие как CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi и NVENC/NVDEC, а также работать совместно с модулями ядра nvidia-uvm.ko, nvidia-modeset.ko и nvidia-drm.ko. Поддерживаются как старые семейства видеокарт (Maxwell, Pascal, Volta), так и современные видеокарты, оснащённые GSP-прошивками (Turing, Ampere, Hopper, Ada Lovelace, Blackwell, Rubin).",
   "keywords": [
-    "code", "opensuse", "org"
+    "nvdriver", "Rust", "GPU", "NVIDIA"
   ],
-  "articleBody": "Разработчики проекта openSUSE объявили о решении закрыть хостинг кода code.opensuse.org. Остановка работы code.opensuse.org намечена на 7 декабря. В качестве причин названо отсутствие активных сопровождающих и бесполезность сервиса для сообщества из-за проблем со стабильностью и безопасностью. Сервис code.opensuse.org построен на платформе Pagure, от использования которой в прошлом году отказался проект Fedora, после чего разработка платформы практические остановилась.\nhttps://www.opennet.ru/opennews/art.shtml?num=66796\n",
-  "wordCount" : "57",
+  "articleBody": "Для ядра Linux подготовлена первая версия открытого драйвера nvdriver для GPU NVIDIA, созданного на языке Rust с использованием AI-инструментов и методологии чистой комнаты. Драйвер позволяет использовать немодифицированные компоненты, выполняемые в пользовательском пространстве и завязанные на проприетарный драйвер NVIDIA, такие как CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi и NVENC/NVDEC, а также работать совместно с модулями ядра nvidia-uvm.ko, nvidia-modeset.ko и nvidia-drm.ko. Поддерживаются как старые семейства видеокарт (Maxwell, Pascal, Volta), так и современные видеокарты, оснащённые GSP-прошивками (Turing, Ampere, Hopper, Ada Lovelace, Blackwell, Rubin). Возможна сборка для архитектур x86_64 и ARM64.\nhttps://www.opennet.ru/opennews/art.shtml?num=66797\n",
+  "wordCount" : "88",
   "inLanguage": "en",
-  "datePublished": "2026-11-30T22:37:48+05:00",
-  "dateModified": "2026-11-30T22:37:48+05:00",
+  "datePublished": "2026-11-30T23:37:57+05:00",
+  "dateModified": "2026-11-30T23:37:57+05:00",
   "author":{
     "@type": "Person",
     "name": "ihadtoinstalllinux"
@@ -198,23 +195,24 @@ https://www.opennet.ru/opennews/art.shtml?num=66796"/>
   <header class="post-header">
     <div class="breadcrumbs"><a href="https://ihadtoinstalllinux.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://ihadtoinstalllinux.github.io/posts/">Posts</a></div>
     <h1 class="post-title">
-      Прекращение работы сервиса code.opensuse.org
+      Первый выпуск nvdriver, написанного на Rust драйвера для GPU NVIDIA
     </h1>
-    <div class="post-meta"><span title='2026-11-30 22:37:48 +0500 +05'>November 30, 2026</span>&nbsp;·&nbsp;ihadtoinstalllinux
+    <div class="post-meta"><span title='2026-11-30 23:37:57 +0500 +05'>November 30, 2026</span>&nbsp;·&nbsp;ihadtoinstalllinux
 
 </div>
   </header> 
-  <div class="post-content"><p>Разработчики проекта openSUSE объявили о решении закрыть хостинг кода code.opensuse.org. Остановка работы code.opensuse.org намечена на 7 декабря. В качестве причин  названо отсутствие активных сопровождающих и  бесполезность сервиса для сообщества из-за проблем со стабильностью и безопасностью. Сервис code.opensuse.org построен на платформе Pagure, от использования которой в прошлом году отказался проект Fedora, после чего разработка платформы практические остановилась.</p>
-<p><a href="https://www.opennet.ru/opennews/art.shtml?num=66796">https://www.opennet.ru/opennews/art.shtml?num=66796</a></p>
+  <div class="post-content"><p>Для ядра Linux подготовлена первая версия открытого драйвера nvdriver для GPU NVIDIA, созданного на языке Rust с использованием AI-инструментов и  методологии чистой комнаты. Драйвер позволяет использовать немодифицированные компоненты, выполняемые в пользовательском пространстве и завязанные на проприетарный драйвер NVIDIA, такие как CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi и NVENC/NVDEC, а также работать совместно с модулями ядра nvidia-uvm.ko, nvidia-modeset.ko и nvidia-drm.ko. Поддерживаются как старые семейства видеокарт (Maxwell, Pascal, Volta), так и современные видеокарты, оснащённые GSP-прошивками (Turing, Ampere, Hopper, Ada Lovelace, Blackwell, Rubin). Возможна сборка для архитектур  x86_64 и ARM64.</p>
+<p><a href="https://www.opennet.ru/opennews/art.shtml?num=66797">https://www.opennet.ru/opennews/art.shtml?num=66797</a></p>
 
 
   </div>
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="https://ihadtoinstalllinux.github.io/tags/code/">code</a></li>
-      <li><a href="https://ihadtoinstalllinux.github.io/tags/opensuse/">opensuse</a></li>
-      <li><a href="https://ihadtoinstalllinux.github.io/tags/org/">org</a></li>
+      <li><a href="https://ihadtoinstalllinux.github.io/tags/nvdriver/">nvdriver</a></li>
+      <li><a href="https://ihadtoinstalllinux.github.io/tags/rust/">Rust</a></li>
+      <li><a href="https://ihadtoinstalllinux.github.io/tags/gpu/">GPU</a></li>
+      <li><a href="https://ihadtoinstalllinux.github.io/tags/nvidia/">NVIDIA</a></li>
     </ul>
 <nav class="paginav">
   <a class="next" href="https://ihadtoinstalllinux.github.io/posts/about/">
