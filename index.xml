@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:37:57 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 17:38:00 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Раскрыт выявленный Anthropic метод атаки на криптоалгоритмы ML-KEM и ML-DSA</title>
+      <title>Выпуск Armbian 26.11 и DietPi 10.9. Raspberry Pi OS перешёл на ежедневно обновляемые сборки</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Tue, 01 Dec 2026 11:37:57 +0500</pubDate>
+      <pubDate>Tue, 01 Dec 2026 17:38:00 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Группа CIRG (Cryptography Incident Review Group) опубликовала заявление о выявлении компанией Anthropic нового метода атаки на постквантовые криптоалгоритмы, основанные на решении задач теории решёток, такие как стандартизированные NIST алгоритмы инкапсуляции ключей ML-KEM (CRYSTALS-Kyber) и формирования цифровых подписей ML-DSA (Dilithium). Слухи об опасности выявленных проблем оказались сильно преувеличены и на деле опубликованный метод не представляет угрозы на современном этапе развития вычислительной техники. Метод лишь упрощает атаку, но даже при этом упрощении для его применения требуется несуществующий в настоящее время квантовый компьютер и огромное время на совершение атаки, измеряемое &amp;ldquo;астрономическими&amp;rdquo; масштабами.</description>
+      <description>Опубликован выпуск Linux-дистрибутива Armbian 26.11, предоставляющего компактное системное окружение для одноплатных компьютеров с процессорами на базе архитектур ARM, RISC-V и x86, поддерживающее различные модели Raspberry Pi, Odroid, Orange Pi, Banana Pi, Helios64, pine64, Nanopi и Cubieboard на базе процессоров Allwinner, Amlogic, Actionsemi, Freescale / NXP, Marvell Armada, Rockchip, Radxa и Samsung Exynos.
+https://www.opennet.ru/opennews/art.shtml?num=66801</description>
     </item>
     
     <item>
