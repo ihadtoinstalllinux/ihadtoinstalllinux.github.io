@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:37:25 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 02 Dec 2026 17:37:48 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск среды рабочего стола COSMIC 1.12.0</title>
+      <title>usb2shell - уязвимость в ядре Linux, эксплуатируемая через вредоносные USB-устройства. Шуточная уязвимость Terminal2Shell</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Wed, 02 Dec 2026 14:37:25 +0500</pubDate>
+      <pubDate>Wed, 02 Dec 2026 17:37:48 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Компания System76, разрабатывающая Linux-дистрибутив Pop!_OS, опубликовала выпуск среды рабочего стола COSMIC 1.12.0. Пакеты с COSMIC 1.12.0 доступны в дистрибутиве Pop!_OS 26.04 и в ближайшее время ожидаются в Fedora, NixOS, Arch Linux, openSUSE, aerynOS, Redox и CachyOS. Код написан на языке Rust и распространяется под лицензиями GPLv3 (приложения) и MPL-2.0 (библиотеки).
-https://www.opennet.ru/opennews/art.shtml?num=66810</description>
+      <description>Раскрыта информация об уязвимости (CVE-2026-98232) в ядре Linux, получившей кодовое имя usb2shell и позволяющей выполнить код с правами root при подключении к компьютеру специально оформленного USB-устройства. Выявившие проблему исследователи продемонстрировали успешную атаку на систему с Debian 13 в штатной конфигурации, совершённую при помощи программируемого USB-устройства Cynthion. Уязвимость может быть использована для компрометации оставленных без присмотра устройств с заблокированным экраном или встраивания вредоносных изменений в прошивки легитимных устройств, осуществляющих атаку для установки бэкдоров в системы, с которыми они используются.</description>
     </item>
     
     <item>
