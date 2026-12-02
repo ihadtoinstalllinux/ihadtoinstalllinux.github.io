@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>TinyCoder on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/tinycoder/</link>
+    <description>Recent content in TinyCoder on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 00:37:31 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/tinycoder/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Выпуск открытого движка инференса LLM TinyCoder 1.0.9, написанного с нуля на C&#43;&#43;20 и CUDA</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Thu, 03 Dec 2026 00:37:31 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Состоялся релиз открытого движка инференса больших языковых моделей TinyCoder 1.0.9, написанного с нуля на C++20 и CUDA без использования сторонних ML-фреймворков (llama.cpp, ggml, PyTorch, Candle или ExLlamaV3). Движок оформлен в виде встраиваемой C++-библиотеки (tinycoder_core) для GPU NVIDIA архитектур от Turing до Blackwell (sm_75-sm_120) и также включает CPU-бэкенд с динамическим выбором SIMD-инструкций (AMX, AVX-512, AVX2). Все ядра (деквантизация, int8 mma.s8 stream-K GEMM, warp flash attention, gated-delta-net и сэмплеры) реализованы в самом проекте, из внешних зависимостей используется только cuBLAS для базового GEMM.</description>
+    </item>
+    
+  </channel>
+</rss>
