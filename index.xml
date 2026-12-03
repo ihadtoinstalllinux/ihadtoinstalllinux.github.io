@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:37:51 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 23:37:58 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Первый выпуск дистрибутива FyshOS, развивающего собственную среду рабочего стола Tyde</title>
+      <title>Выпуск libtacky 1.3, библиотеки для создания Jabber-клиентов</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 03 Dec 2026 15:37:51 +0500</pubDate>
+      <pubDate>Thu, 03 Dec 2026 23:37:58 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликован первый выпуск дистрибутива FyshOS, основанного на пакетной базе Debian и примечательного поставкой собственной среды рабочего стола Tyde Desktop и фреймворка для разработки графических приложений Fine, развиваемых проектом с 2018 года. В состав также входят разработанные с использованием фреймворка Fine файловый менеджер Fyles, эмулятор терминала FyneTerm, программа для просмотра видео, текстовый редактор, хранитель экрана, менеджер входа Fin, web-браузер Surfy и набор простых игр. Загрузочные iso-образы, способные работать в Live-режиме, подготовлены для архитектур x86_64 (1.</description>
+      <description>Опубликован релиз libtacky 1.3, кроссплатформенной высокоуровневой библиотеки для создания Jabber-клиентов. Библиотека работает по принципу tdlib (Telegram Database library), предоставляет JSON API и берёт на себя все сложности работы с протоколом XMPP на низком уровне, включая управление сессиями, архивом сообщений (MAM) и E2EE-шифрованием (поддерживаются OMEMO 0.3 и 0.9, а также в экспериментальном режиме MTProto и Megolm). Код написан на языках Tcl 9, Rust и C и распространяется под лицензией GPLv3.
+https://www.opennet.ru/opennews/art.shtml?num=66824</description>
     </item>
     
     <item>
