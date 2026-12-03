@@ -6,14 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:37:47 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 04 Dec 2026 03:37:53 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Microsoft адаптировал для XBOX компилятор шейдеров ACO из Mesa и открыл XBOX CLI</title>
+      <title>Выпуск системы тестирования памяти Memtest86&#43; 9.10</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Fri, 04 Dec 2026 02:37:47 +0500</pubDate>
+      <pubDate>Fri, 04 Dec 2026 03:37:53 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Компания Microsoft объявила о добавлении в GDK 2610 (Game Development Kit) экспериментального компилятора шейдеров для игровых консолей XBOX Series X и S, основанного на компиляторе ACO из состава Mesa. Применение нового компилятора шейдеров обеспечивает прирост производительности шейдеров на 8% в среднем и до 20% для отдельных игровых движков и шейдеров. При тестировании компанией Activision зафиксировано ускорение общего времени отрисовки кадра на ~17.66% на устройствах Series X и ~20.65% на устройствах Series S.</description>
+      <description>Доступен выпуск программы для тестирования оперативной памяти Memtest86+ 9.10. Программа не привязана к операционным системам и может запускаться напрямую из прошивки BIOS/UEFI или из загрузчика для проведения полной проверки оперативной памяти. В случае выявления проблем построенная в Memtest86+ карта сбойных участков памяти может использоваться в ядре Linux для исключения проблемных областей при помощи опции memmap. Код проекта распространяется под лицензией GPLv2.
+https://www.opennet.ru/opennews/art.shtml?num=66827</description>
     </item>
     
     <item>
