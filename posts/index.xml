@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:37:53 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 05 Dec 2026 16:37:20 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск Tinygo 0.45, компилятора языка Go для маломощных систем</title>
+      <title>Tinybrowser - web-браузер для запуска внутри других браузеров</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sat, 05 Dec 2026 15:37:53 +0500</pubDate>
+      <pubDate>Sat, 05 Dec 2026 16:37:20 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликован выпуск проекта Tinygo 0.45, развивающего компилятор для языка Go. Компилятор подходит для генерации компактных исполняемых файлов для маломощных систем, таких как микроконтроллеры и встраиваемые устройства, программы для которых должны минимально потреблять память и вычислительные ресурсы. Компиляция для поддерживаемых целевых платформ реализована при помощи LLVM, а библиотеки функций заимствованы из основного инструментария проекта Go. Код распространяется под лицензией BSD.
-https://www.opennet.ru/opennews/art.shtml?num=66833</description>
+      <description>Опубликован проект Tinybrowser, позволяющий встраивать функциональность браузера в web-страницы, что даёт возможность запустить минималистичный браузер внутри других браузеров. При помощи Tinybrowser можно организовать изолированную обработку и отрисовку содержимого без применения iframe, используя отдельный движок, скомпилированный в WebAssembly. Tinybrowser также может быть собран для обособленного использования в headless-режиме, например, для автоматизированной работы с сайтами и создания скриншотов. Код Tinybrowser написан на языке Rust и распространяется под лицензией MIT. Готовые сборки подготовлены для Linux, Android, Windows и macOS (исполняемый файл занимает 19МБ).</description>
     </item>
     
     <item>

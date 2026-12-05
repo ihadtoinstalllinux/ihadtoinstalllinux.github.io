@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>web on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/web/</link>
+    <description>Recent content in web on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 16:37:20 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/web/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tinybrowser - web-браузер для запуска внутри других браузеров</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sat, 05 Dec 2026 16:37:20 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Опубликован проект Tinybrowser, позволяющий встраивать функциональность браузера в web-страницы, что даёт возможность запустить минималистичный браузер внутри других браузеров. При помощи Tinybrowser можно организовать изолированную обработку и отрисовку содержимого без применения iframe, используя отдельный движок, скомпилированный в WebAssembly. Tinybrowser также может быть собран для обособленного использования в headless-режиме, например, для автоматизированной работы с сайтами и создания скриншотов. Код Tinybrowser написан на языке Rust и распространяется под лицензией MIT. Готовые сборки подготовлены для Linux, Android, Windows и macOS (исполняемый файл занимает 19МБ).</description>
+    </item>
+    
+  </channel>
+</rss>
