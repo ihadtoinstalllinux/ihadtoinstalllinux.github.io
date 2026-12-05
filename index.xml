@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:37:16 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 05 Dec 2026 11:37:14 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Уязвимости в Mercurial, способные привести к выполнению кода на стороне сервера и клиента</title>
+      <title>Chrome прекратит доверять ключам удостоверяющих центров, использующих ECDSA P-256</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sat, 05 Dec 2026 00:37:16 +0500</pubDate>
+      <pubDate>Sat, 05 Dec 2026 11:37:14 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликован корректирующий выпуск распределённой системы управления версиями Mercurial 7.2.6, в котором устранены 4 уязвимости (CVE не назначены), способные привести к удалённому выполнению кода на сервере или на стороне клиента при обработке специально оформленных репозиториев или bundle-файлов. Клиентская система может быть скомпрометирована при клонировании, получении (pull), распаковке или применении патчей из непроверенных источников или при выполнении команд &amp;ldquo;hg archive&amp;rdquo;, &amp;ldquo;hg cat&amp;rdquo; или &amp;ldquo;hg diff&amp;rdquo; с ревизиями, полученными из непроверенных источников. Сервер может быть атакован при возможности выполнения атакующим push-запросов.</description>
+      <description>Компания Google анонсировала прекращение доверия в Chrome к ключам удостоверяющих центров, использующих эллиптическую кривую ECDSA P-256 (secp256r1), которая наряду с RSA-2048 была исключена из опубликованного АНБ списка рекомендованных алгоритмов. Начиная с 15 марта 2027 года Chrome начнёт выводить полностраничное предупреждение при попытки открытия сайтов, TLS-сертификаты которых связаны с удостоверяющими центрами, применяющими ключи ECDSA P-256.
+https://www.opennet.ru/opennews/art.shtml?num=66835</description>
     </item>
     
     <item>
