@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>OpenSSH on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/openssh/</link>
+    <description>Recent content in OpenSSH on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 15:37:33 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/openssh/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anthropic и OpenAI выявили проблемы в классических криптоалгоритмах. OpenSSH перешёл на ECDSA P-384</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sun, 06 Dec 2026 15:37:33 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Компании Anthropic и OpenAI опубликовали совместное заявление, в котором подтвердили факт обнаружения слабых мест в классических криптоалгоритмах, выявленных независимо обеими компаниями в ходе тестирования ещё не представленных публично AI-моделей. Отмечается, что проблемы присутствуют в лежащем в основе криптоалгоритмов математическом аппарате и не связаны с особенностями их реализации.
+https://www.opennet.ru/opennews/art.shtml?num=66841</description>
+    </item>
+    
+  </channel>
+</rss>
