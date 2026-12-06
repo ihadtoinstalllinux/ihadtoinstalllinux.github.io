@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>MiniOS on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/minios/</link>
+    <description>Recent content in MiniOS on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 14:38:10 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/minios/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Выпуск дистрибутива MiniOS 6</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sun, 06 Dec 2026 14:38:10 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Представлен выпуск MiniOS 6.0.0, модульного дистрибутива на базе Debian 13 &amp;ldquo;Trixie&amp;rdquo; для работы с USB-накопителя. В основных редакциях переработан рабочий стол Xfce, а в легковесной Flux изменились файловый менеджер, композитный сервер и меню приложений. Для хранения сеансов добавлены контейнеры DynBlk со сжатием при записи, cнапшоты SquashFS и шифрование контейнеров с помощью LUKS2. Наряду с модульной установкой доступна классическая установка на диск.
+https://www.opennet.ru/opennews/art.shtml?num=66840</description>
+    </item>
+    
+  </channel>
+</rss>
