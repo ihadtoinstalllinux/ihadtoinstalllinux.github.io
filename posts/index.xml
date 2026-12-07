@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:37:18 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 07 Dec 2026 19:37:30 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск панели Cairo-Dock 3.7</title>
+      <title>Доступен файловый менеджер Luciole 1.0 от разработчиков проекта Noctalia</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Mon, 07 Dec 2026 15:37:18 +0500</pubDate>
+      <pubDate>Mon, 07 Dec 2026 19:37:30 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>После года разработки сформирован выпуск проекта Cairo-Dock 3.7, нацеленного на создание визуально привлекательной, быстрой и настраиваемой панели запуска программ. Cairo-Dock может использоваться как самостоятельная оболочка или применяться для замены или дополнения панелей, штатных для десктоп-окружений. Код проекта написан на языке Си и распространяется под лицензией GPLv3. Готовые пакеты сформированы для Ubuntu и Fedora.
-https://www.opennet.ru/opennews/art.shtml?num=66853</description>
+      <description>Представлен релиз файлового менеджера Luciole 1.0, развиваемого разработчиками пользовательского окружения Noctalia. Файловый менеджер рассчитан на работу с Wayland и предоставляет такие возможности как группировка файлов по типам, предпросмотр, вкладки, сетка пиктограмм, двухпанельный режим и колонки Миллера (каждый новый уровень вложенности ФС открывается в новой вертикальной колонке справа от текущей). Код написан на С++ и распространяется под лицензией MIT. Отрисовка интерфейса производится напрямую через Wayland и OpenGL ES без применения Qt и GTK.</description>
     </item>
     
     <item>
