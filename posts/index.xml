@@ -6,15 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:37:18 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 00:38:09 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Уязвимость в ядре Linux, позволяющая подменить принимающий соединения сокет</title>
+      <title>Релиз Firefox 162</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Tue, 08 Dec 2026 18:37:18 +0500</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:38:09 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>В ядре Linux выявлена уязвимость (CVE-2026-143532), позволяющая непривилегированному локальному пользователю захватить TCP-порт, к которому другим пользователем прикреплён слушающий сокет, принимающий соединения в системе, для перехвата запросов, адресованных уже работающему сетевому сервису. Приложение, ранее принимавшее соединение, после перехвата продолжает выполняться и функции обработки соединений в нём не возвращают ошибку, но обращения клиентов начинает принимать обработчик, запущенный атакующим. Уязвимость может быть эксплуатирована в том числе из изолированных приложений. Выявивший проблему исследователь.
-https://www.opennet.ru/opennews/art.shtml?num=66864</description>
+      <description>Состоялся релиз web-браузера Firefox 162 и сформированы обновления прошлых веток с длительным сроком поддержки - 153.9.0 и 115.47.0. В рамках нового двухнедельного цикла формирования релизов на стадию бета-тестирования переведена ветка Firefox 163, релиз которой намечен на 12 января.
+https://www.opennet.ru/opennews/art.shtml?num=66865</description>
     </item>
     
     <item>
