@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 11:37:13 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Проект QEMU разрешил ограниченный приём изменений, созданных при помощи AI</title>
+      <title>Релиз оконного менеджера IceWM 4.2.0</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Mon, 07 Dec 2026 23:37:27 +0500</pubDate>
+      <pubDate>Tue, 08 Dec 2026 11:37:13 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Разработчики проекта QEMU внесли изменения в правила, регламентирующие использование AI-инструментов при разработке. Вместо ранее применявшегося полного запрета новые правила разрешают принятие кода, сгенерированного при помощи AI, при соблюдении некоторых условий и выделении созданных через AI частей кода при помощи меток &amp;ldquo;AI-used-for:&amp;rdquo;. Ответственность за код, созданный через AI, берут на себя разработчики, передавшие этот код в проект.
-https://www.opennet.ru/opennews/art.shtml?num=66857</description>
+      <description>Доступен выпуск легковесного оконного менеджера IceWM 4.2.0. IceWM предоставляет полноценное управление через клавиатурные комбинации, возможность использования виртуальных рабочих столов, панели задач и меню-приложений, для группировки окон можно использовать вкладки. Оконный менеджер настраивается через достаточно простой файл конфигурации, возможно использование тем оформления. Поддерживается объединение окон в форме вкладок. Доступны встроенные апплеты для мониторинга CPU, памяти, трафика. Отдельно развивается несколько сторонних GUI для настройки, реализаций рабочего стола и редакторов меню. Код написан на языке С++ и распространяется под лицензией LGPLv2.</description>
     </item>
     
     <item>
