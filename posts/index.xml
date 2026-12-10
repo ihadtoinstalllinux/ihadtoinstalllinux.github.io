@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:37:19 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 16:38:02 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск Zorin OS 18.2, дистрибутива для пользователей, привыкших к Windows или macOS</title>
+      <title>В ОС Redox появилась поддержка Wayland</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 10 Dec 2026 14:37:19 +0500</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:38:02 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликован релиз Linux-дистрибутива Zorin OS 18.2, основанного на пакетной базе Ubuntu 24.04. Отмечается, что ветка Zorin OS 18 была загружена 6 млн раз, при том, что около 74% от всех загрузок выполнены пользователями Windows. Публикация обновлений для выпуска Zorin OS 18.2 будет осуществляться до июня 2029 года. Для загрузки предложены три варианта iso-образов (Core, Lite и Education), размером 3.9 и 8.5 ГБ.
-https://www.opennet.ru/opennews/art.shtml?num=66880</description>
+      <description>Разработчики операционной системы Redox, написанной с использованием языка Rust и концепции микроядра, опубликовали отчёт о развитии проекта за ноябрь. Из достижений отмечено добавление начальной поддержки протокола Wayland в развиваемый проектом дисплейный сервер Orbital, реализованное через интеграцию модулей c типовыми компонентами композитного сервера от проекта Smithay. Добавленная возможность позволяет бок о бок открывать окна, использующие протоколы Wayland и Orbital. На текущем этапе разработки поддерживается только сборка Wayland-программ, использующих библиотеку GTK3, а также некоторых демонстраций winit.</description>
     </item>
     
     <item>
