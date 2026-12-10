@@ -6,15 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:37:51 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 10:37:52 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Обновления nginx 1.31.11 и Apache httpd 2.4.72 с устранением потенциальных RCE-уязвимостей</title>
+      <title>Выпуск Git-клиента WinGit 0.6</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 10 Dec 2026 02:37:51 +0500</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:37:52 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Сформирован выпуск основной ветки nginx 1.31.11, в рамках которой продолжается развитие новых возможностей, а также выпуск параллельно поддерживаемой стабильной ветки nginx 1.30.9, в которую вносятся только изменения, связанные с устранением серьёзных ошибок и уязвимостей. В обновлениях устранено 6 уязвимостей.
-https://www.opennet.ru/opennews/art.shtml?num=66875</description>
+      <description>Опубликован выпуск WinGit 0.6.4, графического клиента для Git, ориентированного на повседневную работу и на начинающих пользователей. Код написан на Java с использованием Swing и FlatLaf и распространяется под лицензией Apache 2.0. Готовые сборки подготовлены для Linux (DEB, RPM, tar.gz) и Windows (Microsoft Store, Chocolatey). В планах поддержка macOS. Интерфейс переведён на русский, английский и чешский языки.
+https://www.opennet.ru/opennews/art.shtml?num=66870</description>
     </item>
     
     <item>
