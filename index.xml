@@ -6,15 +6,14 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:48 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Архитектура набора команд RISC-V получила статус международного стандарта ISO/IEC</title>
+      <title>Выпуск библиотеки Cosmopolitan 5.0, развиваемой для переносимых исполняемых файлов</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sat, 12 Dec 2026 14:37:27 +0500</pubDate>
+      <pubDate>Sat, 12 Dec 2026 15:37:48 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Организация RISC-V International объявила об утверждении спецификаций архитектуры RISC-V в качестве международных стандартов ISO/IEC. Ратифицированы руководства Volume I (Unprivileged Architecture) и Volume II (Privileged Architecture), которые будут опубликованы как стандарты ISO/IEC 26791-1 и ISO/IEC 26791-2. RISC-V стала первой архитектурой набора команд, получившей статус международного стандарта ISO/IEC. Утверждённые спецификации охватывают основные элементы архитектуры, а расширения ISA намерены постепенно стандартизировать по мере их стабилизации.
-https://www.opennet.ru/opennews/art.shtml?num=66896</description>
+      <description>Опубликован выпуск проекта Cosmopolitan 5.0, развивающего стандартную Си-библиотеку и универсальный формат исполняемых файлов, который можно использовать для распространения программ для разных операционных систем без использования интерпретаторов и виртуальных машин. Получаемый при помощи компиляции в GCC и Clang результат компонуется в статически связываемый универсальный исполняемый файл, который пригоден для запуска в любом дистрибутиве Linux, macOS, Windows, FreeBSD, OpenBSD, NetBSD и даже при прямом вызове из BIOS. Проект распространяется под лицензией ISC (упрощённый вариант MIT/BSD).</description>
     </item>
     
     <item>
