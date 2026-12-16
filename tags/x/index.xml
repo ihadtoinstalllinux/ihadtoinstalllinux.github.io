@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>X on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/x/</link>
+    <description>Recent content in X on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 01:37:47 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/x/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Доступен X.Org Server 26.1.0</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Thu, 17 Dec 2026 01:37:47 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Спустя пять лет после прошлого значительного выпуска сформирован релиз X.Org Server 26.1. В состав релиза вошли все поддерживаемые X11-серверы, отличные от Xwayland, такие как Xorg Server, Xephyr, Xnest, Xvfb, Xwin (для Windows) и Xquartz (для MacOS). Xwayland выделен в отдельный проект и больше не входит в состав xorg-server (из кодовой базы удалено более 21 тысячи строк кода). Релиз XWayland 26.1.0 представлен отдельно.
+https://www.opennet.ru/opennews/art.shtml?num=66937</description>
+    </item>
+    
+  </channel>
+</rss>

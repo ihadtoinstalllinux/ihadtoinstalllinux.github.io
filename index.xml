@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:37:57 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 01:37:47 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск системы тестирования памяти Memtest86&#43; 9.20</title>
+      <title>Доступен X.Org Server 26.1.0</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 17 Dec 2026 00:37:57 +0500</pubDate>
+      <pubDate>Thu, 17 Dec 2026 01:37:47 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Доступен выпуск программы для тестирования оперативной памяти Memtest86+ 9.20. Программа не привязана к операционным системам и может запускаться напрямую из прошивки BIOS/UEFI или из загрузчика для проведения полной проверки оперативной памяти. В случае выявления проблем построенная в Memtest86+ карта сбойных участков памяти может использоваться в ядре Linux для исключения проблемных областей при помощи опции memmap. Код проекта распространяется под лицензией GPLv2. В новой версии добавлена поддержка определения CPU Intel Core Ultra Series 4 (Nova Lake, NVL-S), а также устранена регрессия, из-за которой некорректно определялись некоторые DDR5-чипы с Renesas SPD Hub.</description>
+      <description>Спустя пять лет после прошлого значительного выпуска сформирован релиз X.Org Server 26.1. В состав релиза вошли все поддерживаемые X11-серверы, отличные от Xwayland, такие как Xorg Server, Xephyr, Xnest, Xvfb, Xwin (для Windows) и Xquartz (для MacOS). Xwayland выделен в отдельный проект и больше не входит в состав xorg-server (из кодовой базы удалено более 21 тысячи строк кода). Релиз XWayland 26.1.0 представлен отдельно.
+https://www.opennet.ru/opennews/art.shtml?num=66937</description>
     </item>
     
     <item>
