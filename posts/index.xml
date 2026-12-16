@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:37:57 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 00:37:57 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск XWayland 26.1.0, компонента для запуска X11-приложений в Wayland-окружениях</title>
+      <title>Выпуск системы тестирования памяти Memtest86&#43; 9.20</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Wed, 16 Dec 2026 23:37:57 +0500</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:37:57 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>После двух с половиной лет с момента публикации прошлой ветки доступен выпуск XWayland 26.1.0, DDX-компонента (Device-Dependent X), обеспечивающего запуск X.Org Server для организации выполнения X11-приложений в окружениях на базе Wayland.
-https://www.opennet.ru/opennews/art.shtml?num=66936</description>
+      <description>Доступен выпуск программы для тестирования оперативной памяти Memtest86+ 9.20. Программа не привязана к операционным системам и может запускаться напрямую из прошивки BIOS/UEFI или из загрузчика для проведения полной проверки оперативной памяти. В случае выявления проблем построенная в Memtest86+ карта сбойных участков памяти может использоваться в ядре Linux для исключения проблемных областей при помощи опции memmap. Код проекта распространяется под лицензией GPLv2. В новой версии добавлена поддержка определения CPU Intel Core Ultra Series 4 (Nova Lake, NVL-S), а также устранена регрессия, из-за которой некорректно определялись некоторые DDR5-чипы с Renesas SPD Hub.</description>
     </item>
     
     <item>
