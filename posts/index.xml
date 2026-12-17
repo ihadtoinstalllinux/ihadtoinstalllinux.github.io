@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:37:58 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 16:38:05 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Релиз CAINE 15.0, дистрибутива для выявления скрытых данных</title>
+      <title>Применение атаки Rowhammer для воссоздания ключей на базе постквантовых алгоритмов ML-KEM и ML-DSA</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 17 Dec 2026 14:37:58 +0500</pubDate>
+      <pubDate>Thu, 17 Dec 2026 16:38:05 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Состоялся релиз CAINE 15.0 (Computer Aided INvestigative Environment), специализированного Live-дистрибутива для проведения криминалистического анализа, поиска скрытых и удалённых данных на дисках и выявления остаточной информации для восстановления картины взлома системы. Дистрибутив основан на Ubuntu и оснащён графическим интерфейсом на базе MATE для управления набором утилит по исследованию Unix- и Windows-систем. Поддерживается загрузка Live-образа в оперативную память. Размер загрузочного iso-образа 4.8 Гб (x86_64).
-https://www.opennet.ru/opennews/art.shtml?num=66942</description>
+      <description>Исследователи из нескольких китайских университетов выявили уязвимость в стандартной реализации схемы обмена ключами ML-KEM (FIPS 203, CRYSTALS-Kyber) и алгоритма формирования цифровых подписей ML-DSA (FIPS 204,CRYSTALS-Dilithium), устойчивых к атакам с использованием квантового компьютера. Уязвимость позволяет применить вариант атаки класса Rowhammer для компрометации процесса генерации ключей при возможности выполнения кода в системе, на которой осуществляется работа с ключами. Показано, что искажения одного бита оперативной памяти в момент формирования случайного вектора при генерации ключей достаточно для полного восстановления закрытого ключа.</description>
     </item>
     
     <item>
