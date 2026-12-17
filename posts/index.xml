@@ -6,14 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:37:17 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 14:37:58 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Компрометация инфраструктуры Redis привела к утечке ключей и данных из 26 клиентских БД</title>
+      <title>Релиз CAINE 15.0, дистрибутива для выявления скрытых данных</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 17 Dec 2026 13:37:17 +0500</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:37:58 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Компания Redis сообщила об инциденте, в результате которого 13 декабря атакующие получили доступ к стороннему сервису, используемому разработчиками Redis для обработки результатов выполнения тестов, и извлекли хранящиеся в нём GitHub-токены двух инженеров Redis. 14 декабря атакующие при помощи скомпрометированных токенов внедрили вредоносные обработчики GitHub Actions и добились выполнения своего кода в окружениях, применяемых для сборки и тестирования кода в репозиториях компании. Атакующие получили доступ к ключам от AWS/EC2, API AI-сервисов и GitHub App, а также токенам для публикации пакета jsonpath_rs в crates.</description>
+      <description>Состоялся релиз CAINE 15.0 (Computer Aided INvestigative Environment), специализированного Live-дистрибутива для проведения криминалистического анализа, поиска скрытых и удалённых данных на дисках и выявления остаточной информации для восстановления картины взлома системы. Дистрибутив основан на Ubuntu и оснащён графическим интерфейсом на базе MATE для управления набором утилит по исследованию Unix- и Windows-систем. Поддерживается загрузка Live-образа в оперативную память. Размер загрузочного iso-образа 4.8 Гб (x86_64).
+https://www.opennet.ru/opennews/art.shtml?num=66942</description>
     </item>
     
     <item>
