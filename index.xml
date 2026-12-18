@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:37:38 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 14:37:32 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Представлен VAUR, клон репозитория AUR с верифицированными пакетами</title>
+      <title>В Node.js 26.15.1 устранена уязвимость, удалённо эксплуатируемая при обработке JSON</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Fri, 18 Dec 2026 13:37:38 +0500</pubDate>
+      <pubDate>Fri, 18 Dec 2026 14:37:32 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Компания Butterfly, развивающая дистрибутив Pond, основанный на Arch Linux, ввела в строй общедоступный репозторий VAUR (Verified Arch User Repository), в который переносятся пакеты из репозитория AUR (Arch User Repository), прошедшие проверку на предмет отсутствия вредоносных изменений и проблем с безопасностью. В настоящее время в VAUR перенесено более 139 тысяч пакетов, а 751 пакет отфильтрован из-за выявленных проблем. Проверка выполнена через анализ пакетов с использованием AI-моделей GPT-6.3 Astra и Claude Mythos 5.</description>
+      <description>Опубликован выпуск JavaScript-платформы Node.js 26.15.1, в котором устранена критическая уязвимость (CVE-2026-143945), позволяющая выполнить свой код на сервере при обработке специально оформленных внешних данных в формате JSON. Проблема проявляется только в ветке Node.js 26.x и не затрагивает серии 24.x и 22.x. Разработчики подтвердили наличие рабочего эксплоита, позволяющего атаковать некоторые приложения, запущенные с использованием штатной сборки Node.js 26.15.0.
+https://www.opennet.ru/opennews/art.shtml?num=66953</description>
     </item>
     
     <item>
