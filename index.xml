@@ -6,15 +6,14 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:38:12 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 11:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Новые версии PHP с устранением 5 критических уязвимостей</title>
+      <title>Выпуск системы фильтрации спама SpamAssassin 4.0.3 с устранением 60 уязвимостей</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Fri, 18 Dec 2026 00:38:12 +0500</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:37:27 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликованы корректирующие выпуски PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 и 8.6.1 с устранением 15 уязвимостей, из которых 5 присвоен критический уровень опасности, 3 - высокий, а 7 - умеренный. Продемонстрированы прототипы эксплоитов, но эксплуатация критических уязвимостей возможна только в нестандартных конфигурациях или при наличии определённых конструкций в PHP-приложениях.
-https://www.opennet.ru/opennews/art.shtml?num=66947</description>
+      <description>Опубликован релиз платформы для фильтрации спама SpamAssassin 4.0.3, принимающий решение о блокировке на основании сводного весового коэффициента, вычисленного с использованием различных проверок, таких как контекстный анализ, чёрные и белые списки DNSBL, байесовские классификаторы, сигнатуры известного спама, аутентификация отправителя по SPF и DKIM. Код SpamAssassin написан на языке Perl и распространяется под лицензией Apache 2.0. Выпуск примечателен устранением 60 уязвимостей, из которых 9 могут привести к выполнению кода или повышению своих привилегий, 6 к подстановке SQL-запросов, регулярных выражений или заголовков, 5 к обходу фильтров, и несколько десятков к отказу в обслуживании, исчерпанию памяти или созданию высокой нагрузки на CPU.</description>
     </item>
     
     <item>
