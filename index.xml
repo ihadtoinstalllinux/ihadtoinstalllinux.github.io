@@ -6,15 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:37:32 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 15:37:55 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>В Node.js 26.15.1 устранена уязвимость, удалённо эксплуатируемая при обработке JSON</title>
+      <title>Выпуск эмулятора QEMU 11.2.0. Движение по созданию форка VirtualBox</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Fri, 18 Dec 2026 14:37:32 +0500</pubDate>
+      <pubDate>Fri, 18 Dec 2026 15:37:55 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликован выпуск JavaScript-платформы Node.js 26.15.1, в котором устранена критическая уязвимость (CVE-2026-143945), позволяющая выполнить свой код на сервере при обработке специально оформленных внешних данных в формате JSON. Проблема проявляется только в ветке Node.js 26.x и не затрагивает серии 24.x и 22.x. Разработчики подтвердили наличие рабочего эксплоита, позволяющего атаковать некоторые приложения, запущенные с использованием штатной сборки Node.js 26.15.0.
-https://www.opennet.ru/opennews/art.shtml?num=66953</description>
+      <description>Представлен релиз проекта QEMU 11.2.0. В качестве эмулятора QEMU позволяет запустить программу, собранную для одной аппаратной платформы на системе с совершенно иной архитектурой, например, выполнить приложение для ARM на x86-совместимом ПК. В режиме виртуализации в QEMU производительность выполнения кода в изолированном окружении близка к аппаратной системе за счёт прямого выполнения инструкций на CPU и задействования гипервизора Xen или модуля KVM в Linux, или модуля NVMM в NetBSD.
+https://www.opennet.ru/opennews/art.shtml?num=66954</description>
     </item>
     
     <item>
