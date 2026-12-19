@@ -6,15 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:37:39 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 18:37:16 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск Bastille 0.15, системы управления контейнерами на основе FreeBSD Jail</title>
+      <title>Выпуск системного менеджера systemd 263 с первым компонентом на языке Rust</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sat, 19 Dec 2026 13:37:39 +0500</pubDate>
+      <pubDate>Sat, 19 Dec 2026 18:37:16 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Опубликован выпуск Bastille 0.15, системы для автоматизации развёртывания и управления приложениями, запускаемыми в контейнерах, изолированных при помощи механизма FreeBSD Jail. Код написан на Shell, не требует для работы внешних зависимостей и распространяется под лицензией BSD.
-https://www.opennet.ru/opennews/art.shtml?num=66961</description>
+      <description>После трёх месяцев разработки доступен релиз системного менеджера systemd 263. В новой версии добавлена поддержка языка Rust, утилита systemd-keyring-setup на Rust, поддержка тегов в unit-файлах, новый сервис systemd-ptybrokerd, утилита systemd-manifest, объединены systemd-networkd и networkctl, поддержка постквантового ML-DSA-44 DNSSEC в systemd-resolved.
+https://www.opennet.ru/opennews/art.shtml?num=66964</description>
     </item>
     
     <item>
