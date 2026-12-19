@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:37:16 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 22:37:30 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск системного менеджера systemd 263 с первым компонентом на языке Rust</title>
+      <title>В Googlebook на базе Android реализован режим для установки и запуска графических Linux-приложений</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sat, 19 Dec 2026 18:37:16 +0500</pubDate>
+      <pubDate>Sat, 19 Dec 2026 22:37:30 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>После трёх месяцев разработки доступен релиз системного менеджера systemd 263. В новой версии добавлена поддержка языка Rust, утилита systemd-keyring-setup на Rust, поддержка тегов в unit-файлах, новый сервис systemd-ptybrokerd, утилита systemd-manifest, объединены systemd-networkd и networkctl, поддержка постквантового ML-DSA-44 DNSSEC в systemd-resolved.
-https://www.opennet.ru/opennews/art.shtml?num=66964</description>
+      <description>Компания Google реализовала предварительную версию режима &amp;ldquo;Apps Lab&amp;rdquo;, позволяющего запускать в Android-окружении ноутбуков Googlebook графические Linux-приложения. В отличие от ранее доступной возможности запуска подобных программ в виртуальной машине через приложение Linux Terminal, новый режим обеспечивает более тесную интеграцию с основным окружением, упрощает поиск и установку Linux-программ, даёт возможность запускать каждое приложение в отдельном окне и позволяет бесшовно работать с ними как со штатными приложениями. В качестве примеров программ, которые можно запускать в Googlebook, упомянуты GIMP, Blender, Inkscape, LibreOffice и Android Studio.</description>
     </item>
     
     <item>
