@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>kTLS on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/ktls/</link>
+    <description>Recent content in kTLS on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 20 Dec 2026 23:38:11 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/ktls/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Уязвимости в kTLS и TCP/IP стеке ядра Linux, позволяющие локально получить права root в системе</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sun, 20 Dec 2026 23:38:11 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>В модуле ядра Linux с реализацией протокола TLS (kTLS) выявлена уязвимость (CVE-2026-145930), позволяющая локальному непривилегированному пользователю получить права root, перезаписав данные в страничном кэше. Проблеме присвоено кодовое имя &amp;ldquo;Dirty Wrap&amp;rdquo;, по аналогии с выявлявшимися в прошлом похожими уязвимостями Dirty Frag, Dirty Clone, Dirty Decrypt, Dirty Pipe и Dirty COW. Проблема проявляется начиная с ядра Linux 4.20 (2018 год) и опасна наличием рабочего эксплоита. Работа эксплоита продемонстрирована в конфигурации по умолчанию дистрибутивов Ubuntu 24.</description>
+    </item>
+    
+  </channel>
+</rss>
