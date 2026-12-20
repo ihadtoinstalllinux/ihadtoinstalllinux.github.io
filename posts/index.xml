@@ -6,14 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:38:11 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 21 Dec 2026 00:37:34 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Уязвимости в kTLS и TCP/IP стеке ядра Linux, позволяющие локально получить права root в системе</title>
+      <title>Обновление Shotstars 5.0, инструмента для отслеживания звёзд на GitHub </title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sun, 20 Dec 2026 23:38:11 +0500</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:37:34 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>В модуле ядра Linux с реализацией протокола TLS (kTLS) выявлена уязвимость (CVE-2026-145930), позволяющая локальному непривилегированному пользователю получить права root, перезаписав данные в страничном кэше. Проблеме присвоено кодовое имя &amp;ldquo;Dirty Wrap&amp;rdquo;, по аналогии с выявлявшимися в прошлом похожими уязвимостями Dirty Frag, Dirty Clone, Dirty Decrypt, Dirty Pipe и Dirty COW. Проблема проявляется начиная с ядра Linux 4.20 (2018 год) и опасна наличием рабочего эксплоита. Работа эксплоита продемонстрирована в конфигурации по умолчанию дистрибутивов Ubuntu 24.</description>
+      <description>Обновлён инструмент Shotstars 5.0, отслеживающий движение, исчезновение и появление фиктивных &amp;ldquo;звёзд&amp;rdquo; у проектов на GitHub. Штатные возможности GitHub не предоставляют пользователям информацию по убывающим &amp;ldquo;звёздам&amp;rdquo; в проекте и позволяют получить сведения только по их прибавлению. Проект написан на языке Python и распространяется под лицензией GPLv3+.
+https://www.opennet.ru/opennews/art.shtml?num=66970</description>
     </item>
     
     <item>
