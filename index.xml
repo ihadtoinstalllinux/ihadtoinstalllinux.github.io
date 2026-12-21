@@ -6,15 +6,14 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:37:59 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 21 Dec 2026 15:37:42 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Проект Oxygen Labs экспериментирует с новыми стилями интерфейса KDE</title>
+      <title>Релиз ядра Linux 7.4, крупнейшего по числу изменений</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Mon, 21 Dec 2026 01:37:59 +0500</pubDate>
+      <pubDate>Mon, 21 Dec 2026 15:37:42 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Проект Oxygen Labs развивает новые подходы в стилизации пользовательского интерфейса KDE. Эксперименты ведутся в следующих направлениях.
-https://www.opennet.ru/opennews/art.shtml?num=66972</description>
+      <description>После двух месяцев разработки Линус Торвальдс представил релиз ядра Linux 7.4. Среди наиболее заметных изменений: режим buffered_iomap в ext4, альтернативные потоки данных в новом драйвере NTFS, опция OPEN_TREE_DROP_MNTNS_MOUNTS в системном вызове open_tree, отложенное выделение bounce-буферов в iomap, прямая отправка данных из GPU в блочное устройство при помощи io_uring, режим ленивого вытеснения задач в планировщиках SCHED_EXT, упаковка пустых областей в core-дампах, удаление Си-реализации IPC Binder, драйвер steal_governor, ограничение пространств имён в Landlock, алгоритм контроля перегрузок TCP ROCCET, включение по умолчанию поддержки HDMI 2.</description>
     </item>
     
     <item>
