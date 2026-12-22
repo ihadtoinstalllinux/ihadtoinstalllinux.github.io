@@ -6,15 +6,14 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 01:38:01 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Релиз системы управления исходными текстами Git 2.98</title>
+      <title>Инсталлятор Aurora для установки Linux-дистрибутивов на ARM-компьютеры Apple</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Tue, 22 Dec 2026 17:37:27 +0500</pubDate>
+      <pubDate>Wed, 23 Dec 2026 01:38:01 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Представлен релиз распределенной системы управления исходными текстами Git 2.98. Формирование выпуска Git 2.98 следом за 2.56 объясняется желанием показать приближение версии Git 3.0, в которой будут предложены знаковые изменения. После Git 2.98 намерены сформировать выпуск 2.99, который будет включать все новые возможности Git 3.0, сохраняющие обратную совместимость. Далее будут выпущены два корректирующих релиза - Git 3.0 и 2.99.1, отличающиеся тем, что в версии 3.0 будут изменены настройки по умолчанию.
-https://www.opennet.ru/opennews/art.shtml?num=66988</description>
+      <description>Представлен бета-выпуск проекта Aurora Silicon, развивающего инструментарий для установки Linux-дистрибутивов на устройства Mac с ARM-процессорами Apple Silicon. Инсталляторы подготовлены для дистрибутивов Fedora, Arch Linux, Debian и NixOS c рабочими столами GNOME и KDE Plasma, Ubuntu c GNOME и Omarchy с Hyprland. Из платформ Apple в той или иной степени поддерживаются устройства на чипах M1, M2, M3, M4, M5, M6 и A18 Pro, такие как MacBook Air, MacBook Pro, MacBook Neo и Mac mini.</description>
     </item>
     
     <item>
