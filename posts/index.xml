@@ -6,15 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:38:15 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 16:37:46 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Возобновлена разработка web-браузера Eolie, развиваемого для GNOME</title>
+      <title>Представлена мобильная платформа VioletOS, использующая микроядро seL4</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Wed, 23 Dec 2026 15:38:15 +0500</pubDate>
+      <pubDate>Wed, 23 Dec 2026 16:37:46 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>После шестилетней приостановки разработки возобновилась работа над web-браузером Eolie, оптимизированным для использования в окружении GNOME. Элементы управления браузером и адресная строка вынесены в заголовок окна, а вкладки размещаются в боковой панели в форме миниатюрных кнопок. Код проекта написан на языке Python и распространяется под лицензией GPLv3. Для установки доступны пакеты в форматах deb и flatpak.
-https://www.opennet.ru/opennews/art.shtml?num=67001</description>
+      <description>Проект VioletOS развивает открытую мобильную платформу для смартфонов, построенную поверх микроядра seL4, для которого ранее была проведена формальная верификация надёжности и безопасности работы на системах с архитектурой AArch64. Платформа VioletOS сосредоточена на безопасности, строгой изоляции компонентов и использовании языка Rust для разработки драйверов и сервисов. Код платформы распространяется под лицензией MIT. Ключевой особенностью VioletOS является предоставление пользователям AI-инструментов для генерации приложений или доработки штатных приложений.
+https://www.opennet.ru/opennews/art.shtml?num=67002</description>
     </item>
     
     <item>
