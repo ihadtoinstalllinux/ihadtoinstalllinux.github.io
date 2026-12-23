@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>GPUScope on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/gpuscope/</link>
+    <description>Recent content in GPUScope on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Dec 2026 01:38:00 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/gpuscope/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Атака GPUScope для определения сайтов во вкладках браузера через анализ активности GPU</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Thu, 24 Dec 2026 01:38:00 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Группа исследователей из Рурского университета и общества Макса Планка разработала новый метод атаки по сторонним каналам, позволяющий через анализ задержек при выполнении операций на GPU определить сайты или видео, просматриваемые в других вкладках. Атака, которой присвоено кодовое имя GPUScope, осуществляется через обращение к API WebGL из JavaScript-кода, запущенного при открытии web-страницы атакующего. Определяется только контент, на котором заранее натренирована модель машинного обучения, задействованная для анализа задержек. В проведённых экспериментах точность распознания среди 50 видеороликов YouTube составила 63.</description>
+    </item>
+    
+  </channel>
+</rss>
