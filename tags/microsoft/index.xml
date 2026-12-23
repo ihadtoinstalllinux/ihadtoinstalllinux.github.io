@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Microsoft on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/microsoft/</link>
+    <description>Recent content in Microsoft on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Dec 2026 14:37:15 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/microsoft/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Microsoft опубликовал второй выпуск системы sandbox-изоляции Litebox</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Wed, 23 Dec 2026 14:37:15 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Компания Microsoft опубликовала выпуск проекта Litebox 0.2, развивающего сфокусированную на безопасности операционную систему, реализованную в форме библиотеки (Library OS, сервисы операционной системы напрямую встраиваются в приложение без использования системных вызовов). Litebox может использоваться в программах или ядрах как дополнительный слой изоляции, блокирующий доступ к излишней функциональности ядер или API. Код проекта написан на языке Rust и открыт под лицензией MIT.
+https://www.opennet.ru/opennews/art.shtml?num=67000</description>
+    </item>
+    
+  </channel>
+</rss>
