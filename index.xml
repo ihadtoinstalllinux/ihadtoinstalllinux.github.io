@@ -6,14 +6,14 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:38:00 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 24 Dec 2026 12:37:36 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Атака GPUScope для определения сайтов во вкладках браузера через анализ активности GPU</title>
+      <title>Выпуск дистрибутива MX Linux 25.4</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 24 Dec 2026 01:38:00 +0500</pubDate>
+      <pubDate>Thu, 24 Dec 2026 12:37:36 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Группа исследователей из Рурского университета и общества Макса Планка разработала новый метод атаки по сторонним каналам, позволяющий через анализ задержек при выполнении операций на GPU определить сайты или видео, просматриваемые в других вкладках. Атака, которой присвоено кодовое имя GPUScope, осуществляется через обращение к API WebGL из JavaScript-кода, запущенного при открытии web-страницы атакующего. Определяется только контент, на котором заранее натренирована модель машинного обучения, задействованная для анализа задержек. В проведённых экспериментах точность распознания среди 50 видеороликов YouTube составила 63.</description>
+      <description>Опубликован релиз легковесного дистрибутива MX Linux 25.4, созданного в результате совместной работы сообществ, образовавшихся вокруг проектов antiX и MEPIS. Выпуск основан на пакетной базе Debian с улучшениями от проекта antiX и пакетами из собственного репозитория. В дистрибутиве на выбор можно использовать системы инициализации sysVinit и systemd. Поставляются собственные инструменты для настройки и развёртывания системы. Для загрузки доступны 64-разрядные сборки (x86_64) с рабочим столом Xfce (2.8 ГБ), а также сборки с рабочим столом KDE (3.</description>
     </item>
     
     <item>
