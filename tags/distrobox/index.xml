@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Distrobox on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/distrobox/</link>
+    <description>Recent content in Distrobox on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 15:37:56 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/distrobox/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Выпуск Distrobox 2.0 инструментария для вложенного запуска дистрибутивов</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Fri, 25 Dec 2026 15:37:56 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Опубликован инструментарий Distrobox 2.0, позволяющий быстро установить и запустить в контейнере любой дистрибутив Linux и обеспечить его интеграцию с основной системой. Код проекта распространяется под лицензией GPLv3. Ключевым изменением в ветке 2.0 стало полное переписывание кода проекта на языке Go (ранее использовался Shell). Основной причиной перехода на Go упоминается желание упростить сопровождение кодовой базы. В master-ветке переход на Go был произведён несколько месяцев назад и с тех пор основное внимание было уделено выявлению ошибок, регрессий и расхождений поведения со старой версией на Shell.</description>
+    </item>
+    
+  </channel>
+</rss>
