@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:37:35 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 25 Dec 2026 13:38:04 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Разработчики OpenCode опубликовали язык программирования Blood</title>
+      <title>В пакете anacron, применяемом в Debian и Ubuntu, выявлен бэкдор, внедрённый год назад</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Thu, 24 Dec 2026 21:37:35 +0500</pubDate>
+      <pubDate>Fri, 25 Dec 2026 13:38:04 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Разработчики открытого AI-агента OpenCode создали язык программирования Blood, напоминающий по возможностям язык Rust, но с упрощённым синтаксисом. Приложения на языке Blood могут компилироваться в машинный код или в WebAssembly для выполнения в браузерах. Язык гарантирует безопасную работу с памятью без применения сборщика мусора, обеспечивает высокую производительность, пригоден для системного программирования и предлагает возможности для повышения удобства разработки. Инструментарий и компилятор распространяются под лицензией MIT.
-https://www.opennet.ru/opennews/art.shtml?num=67008</description>
+      <description>Исследователь безопасности из компании Google выявил бэкдор в пакете anacron, поставляемом в штатных репозиториях Debian и применяемом по умолчанию в десктопных сборках Debian и Ubuntu. Добавленное в пакет вредоносное изменение даёт возможность атакующему запустить с правами root код, размещённый в файле /tmp/anacron-XXXXXXX. Бэкдор был внедрён 16 декабря 2025 года и проявляется в версиях пакета с 2.3-46 по 2.3-53, которые более года входят в состав веток Debian Testing, Experimental и Unstable. Проблемная версия пакета также включена в Ubuntu 26.</description>
     </item>
     
     <item>
