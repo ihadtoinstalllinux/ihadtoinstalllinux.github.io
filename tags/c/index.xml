@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>C on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/c/</link>
+    <description>Recent content in C on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 26 Dec 2026 18:38:07 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/c/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Открыт FTLC, высокопроизводительный компилятор для C и C&#43;&#43;</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sat, 26 Dec 2026 18:38:07 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Опубликован первый общедоступный выпуск компилятора FTLC, поддерживающего стандарты C23 и C++23 c расширениями GNU, обеспечивающего сверхбыструю компиляцию и генерирующего исполняемые файлы, обгоняющие по производительности проекты, собранные в GCC 16 и Clang 23. В проведённых тестах компилятор FTLC обогнал GCC 15 в режиме &amp;ldquo;-O3&amp;rdquo; в 405 раз по скорости сборки и сформировал исполняемый файл в 1.74 раза меньше по размеру и в 1.21 раза превосходящий по производительности. Код компилятора написан на C++ и открыт под лицензией MIT.</description>
+    </item>
+    
+  </channel>
+</rss>
