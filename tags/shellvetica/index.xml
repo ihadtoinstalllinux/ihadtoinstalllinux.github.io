@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Shellvetica on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/shellvetica/</link>
+    <description>Recent content in Shellvetica on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 27 Dec 2026 17:38:05 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/shellvetica/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType </title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sun, 27 Dec 2026 17:38:05 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать &amp;ldquo;$ команда&amp;rdquo; и ввести &amp;quot; \&amp;quot; вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги.</description>
+    </item>
+    
+  </channel>
+</rss>
