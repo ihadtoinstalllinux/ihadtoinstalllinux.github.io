@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AV1 on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/av1/</link>
+    <description>Recent content in AV1 on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 27 Dec 2026 16:37:55 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/av1/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Выпуск dav1d 1.6, декодировщика AV1 от проектов VideoLAN и FFmpeg </title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Sun, 27 Dec 2026 16:37:55 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>Сообщества VideoLAN и FFmpeg опубликовали выпуск библиотеки dav1d 1.6.0 с реализацией альтернативного свободного декодировщика формата кодирования видео AV1. Код проекта написан на языке C (C99) с ассемблерными вставками (NASM/GAS) и распространяется под лицензией BSD. Реализована поддержка архитектур x86, x86_64, ARMv7 и ARMv8, и операционных систем FreeBSD, Linux, Windows, macOS, Android и iOS.
+https://www.opennet.ru/opennews/art.shtml?num=67023</description>
+    </item>
+    
+  </channel>
+</rss>
