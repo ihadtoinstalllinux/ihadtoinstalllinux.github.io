@@ -5,9 +5,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType  | iHADtoinstalllinux</title>
-<meta name="keywords" content="Unix, Shellvetica, TrueType" />
-<meta name="description" content="Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать &ldquo;$ команда&rdquo; и ввести &quot; \&quot; вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги.">
+<title>Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra | iHADtoinstalllinux</title>
+<meta name="keywords" content="Guix, Adastra" />
+<meta name="description" content="Пакетный менеджер GNU Guix включён в штатный инструментарий развёртывания приложений в кластере Adastra, в 2022 году занимавший 10 место в рейтинге 500 самых высокопроизводительных компьютеров мира (сейчас занимает 61 место). Подготовленный для развёртывания при помощи Guix программный стек использует связку Open MPI и HIP/ROCm для распределённых вычислений, и адаптирован для работы на узлах с ускорителями AMD MI250X/MI300A и сетью обмена данными Slingshot. Препятствием, которое не позволяло ранее использовать Guix для развёртывания ПО на узлах кластеров, была необходимость запуска фонового процесса guix-daemon с правами root.">
 <meta name="author" content="ihadtoinstalllinux">
 <link rel="canonical" href="https://ihadtoinstalllinux.github.io/posts/news/" />
 <link crossorigin="anonymous" href="/assets/css/stylesheet.min.c88963fe2d79462000fd0fb1b3737783c32855d340583e4523343f8735c787f0.css" integrity="sha256-yIlj/i15RiAA/Q&#43;xs3N3g8MoVdNAWD5FIzQ/hzXHh/A=" rel="preload stylesheet" as="style">
@@ -57,16 +57,16 @@
         }
 
     </style>
-</noscript><meta property="og:title" content="Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType " />
-<meta property="og:description" content="Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать &ldquo;$ команда&rdquo; и ввести &quot; \&quot; вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги." />
+</noscript><meta property="og:title" content="Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra" />
+<meta property="og:description" content="Пакетный менеджер GNU Guix включён в штатный инструментарий развёртывания приложений в кластере Adastra, в 2022 году занимавший 10 место в рейтинге 500 самых высокопроизводительных компьютеров мира (сейчас занимает 61 место). Подготовленный для развёртывания при помощи Guix программный стек использует связку Open MPI и HIP/ROCm для распределённых вычислений, и адаптирован для работы на узлах с ускорителями AMD MI250X/MI300A и сетью обмена данными Slingshot. Препятствием, которое не позволяло ранее использовать Guix для развёртывания ПО на узлах кластеров, была необходимость запуска фонового процесса guix-daemon с правами root." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://ihadtoinstalllinux.github.io/posts/news/" /><meta property="article:section" content="posts" />
-<meta property="article:published_time" content="2026-12-27T17:38:05&#43;05:00" />
-<meta property="article:modified_time" content="2026-12-27T17:38:05&#43;05:00" />
+<meta property="article:published_time" content="2026-12-27T19:37:41&#43;05:00" />
+<meta property="article:modified_time" content="2026-12-27T19:37:41&#43;05:00" />
 
 <meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType "/>
-<meta name="twitter:description" content="Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать &ldquo;$ команда&rdquo; и ввести &quot; \&quot; вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги."/>
+<meta name="twitter:title" content="Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra"/>
+<meta name="twitter:description" content="Пакетный менеджер GNU Guix включён в штатный инструментарий развёртывания приложений в кластере Adastra, в 2022 году занимавший 10 место в рейтинге 500 самых высокопроизводительных компьютеров мира (сейчас занимает 61 место). Подготовленный для развёртывания при помощи Guix программный стек использует связку Open MPI и HIP/ROCm для распределённых вычислений, и адаптирован для работы на узлах с ускорителями AMD MI250X/MI300A и сетью обмена данными Slingshot. Препятствием, которое не позволяло ранее использовать Guix для развёртывания ПО на узлах кластеров, была необходимость запуска фонового процесса guix-daemon с правами root."/>
 
 
 <script type="application/ld+json">
@@ -83,7 +83,7 @@
     {
       "@type": "ListItem",
       "position":  2 ,
-      "name": "Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType ",
+      "name": "Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra",
       "item": "https://ihadtoinstalllinux.github.io/posts/news/"
     }
   ]
@@ -93,17 +93,17 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType ",
-  "name": "Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType ",
-  "description": "Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать \u0026ldquo;$ команда\u0026rdquo; и ввести \u0026quot; \\\u0026quot; вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги.",
+  "headline": "Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra",
+  "name": "Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra",
+  "description": "Пакетный менеджер GNU Guix включён в штатный инструментарий развёртывания приложений в кластере Adastra, в 2022 году занимавший 10 место в рейтинге 500 самых высокопроизводительных компьютеров мира (сейчас занимает 61 место). Подготовленный для развёртывания при помощи Guix программный стек использует связку Open MPI и HIP/ROCm для распределённых вычислений, и адаптирован для работы на узлах с ускорителями AMD MI250X/MI300A и сетью обмена данными Slingshot. Препятствием, которое не позволяло ранее использовать Guix для развёртывания ПО на узлах кластеров, была необходимость запуска фонового процесса guix-daemon с правами root.",
   "keywords": [
-    "Unix", "Shellvetica", "TrueType"
+    "Guix", "Adastra"
   ],
-  "articleBody": "Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать “$ команда” и ввести \" \\\" вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги. Для Shellvetica также разработан пакетный менеджер “courier”, позволяющий устанавливать дополнительные пакеты.\nhttps://www.opennet.ru/opennews/art.shtml?num=67024\n",
-  "wordCount" : "86",
+  "articleBody": "Пакетный менеджер GNU Guix включён в штатный инструментарий развёртывания приложений в кластере Adastra, в 2022 году занимавший 10 место в рейтинге 500 самых высокопроизводительных компьютеров мира (сейчас занимает 61 место). Подготовленный для развёртывания при помощи Guix программный стек использует связку Open MPI и HIP/ROCm для распределённых вычислений, и адаптирован для работы на узлах с ускорителями AMD MI250X/MI300A и сетью обмена данными Slingshot. Препятствием, которое не позволяло ранее использовать Guix для развёртывания ПО на узлах кластеров, была необходимость запуска фонового процесса guix-daemon с правами root. Для обхода данного ограничения в версию Guix 1.5.0 был добавлен режим работы без прав root (rootless).\nhttps://www.opennet.ru/opennews/art.shtml?num=67026\n",
+  "wordCount" : "101",
   "inLanguage": "en",
-  "datePublished": "2026-12-27T17:38:05+05:00",
-  "dateModified": "2026-12-27T17:38:05+05:00",
+  "datePublished": "2026-12-27T19:37:41+05:00",
+  "dateModified": "2026-12-27T19:37:41+05:00",
   "author":{
     "@type": "Person",
     "name": "ihadtoinstalllinux"
@@ -195,23 +195,22 @@
   <header class="post-header">
     <div class="breadcrumbs"><a href="https://ihadtoinstalllinux.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://ihadtoinstalllinux.github.io/posts/">Posts</a></div>
     <h1 class="post-title">
-      Unix-подобная ОС Shellvetica, реализованная внутри шрифта TrueType 
+      Пакетный менеджер Guix задействован для развёртывания приложений в кластере Adastra
     </h1>
-    <div class="post-meta"><span title='2026-12-27 17:38:05 +0500 +05'>December 27, 2026</span>&nbsp;·&nbsp;ihadtoinstalllinux
+    <div class="post-meta"><span title='2026-12-27 19:37:41 +0500 +05'>December 27, 2026</span>&nbsp;·&nbsp;ihadtoinstalllinux
 
 </div>
   </header> 
-  <div class="post-content"><p>Представлена Unix-подобная операционная система Shellvetica, поставляемая в форме TrueType-шрифта и реализованная с использованием механизмов TrueType-шейпинга, определяющих логику сборки и расстановки глифов. Для запуска операционной системы достаточно установить шрифт Shellvetica.ttf и выбрать его в текстовом редакторе. После этого, для запуска команд при вводе текста можно набрать &ldquo;$ команда&rdquo; и ввести &quot; \&quot; вместо клавиши Enter. В Shellvetica доступны типовые утилиты Unix, включая  ls, grep, sort, ed и ps, проверяются права доступа на файлы и каталоги. Для Shellvetica также разработан пакетный менеджер &ldquo;courier&rdquo;, позволяющий устанавливать дополнительные пакеты.</p>
-<p><a href="https://www.opennet.ru/opennews/art.shtml?num=67024">https://www.opennet.ru/opennews/art.shtml?num=67024</a></p>
+  <div class="post-content"><p>Пакетный  менеджер GNU Guix включён в штатный инструментарий развёртывания приложений в кластере Adastra, в 2022 году занимавший 10 место в  рейтинге 500 самых высокопроизводительных компьютеров мира (сейчас занимает 61 место). Подготовленный для развёртывания при помощи Guix программный стек использует связку Open MPI и HIP/ROCm для распределённых вычислений, и адаптирован для работы на узлах с ускорителями AMD MI250X/MI300A и  сетью обмена данными Slingshot. Препятствием, которое не позволяло ранее использовать Guix для развёртывания ПО на узлах кластеров, была необходимость запуска фонового процесса guix-daemon с правами root. Для обхода данного ограничения в версию Guix 1.5.0 был добавлен режим работы без прав root (rootless).</p>
+<p><a href="https://www.opennet.ru/opennews/art.shtml?num=67026">https://www.opennet.ru/opennews/art.shtml?num=67026</a></p>
 
 
   </div>
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="https://ihadtoinstalllinux.github.io/tags/unix/">Unix</a></li>
-      <li><a href="https://ihadtoinstalllinux.github.io/tags/shellvetica/">Shellvetica</a></li>
-      <li><a href="https://ihadtoinstalllinux.github.io/tags/truetype/">TrueType</a></li>
+      <li><a href="https://ihadtoinstalllinux.github.io/tags/guix/">Guix</a></li>
+      <li><a href="https://ihadtoinstalllinux.github.io/tags/adastra/">Adastra</a></li>
     </ul>
 <nav class="paginav">
   <a class="next" href="https://ihadtoinstalllinux.github.io/posts/about/">
