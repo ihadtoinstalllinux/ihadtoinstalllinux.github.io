@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:37:49 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Dec 2026 17:37:40 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>В Claude Desktop выявлен скрытый модуль для отправки телеметрии</title>
+      <title>В базовый состав OpenBSD принята система управления версиями Got</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Mon, 28 Dec 2026 16:37:49 +0500</pubDate>
+      <pubDate>Mon, 28 Dec 2026 17:37:40 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>В официальном приложении Claude Desktop выявлен недокументированный модуль, собирающий данные о системе и пользователе и скрыто передающий их на серверы компании Anthropic. Модуль включён в состав в виде зашифрованного бинарного файла &amp;ldquo;resources/umber-finch.bin&amp;rdquo;, который активируется по команде с сервера. Ключ для расшифровки данного файла отсутствует в составе приложения и передаётся сервером. После активации и расшифровки модуль выполняет 153 запроса к системе и на основании полученных данных отправляет обратно на сервер зашифрованный отчёт.</description>
+      <description>Разработчики проекта OpenBSD перенесли систему управления версиями Got (Game of Trees) в основной состав OpenBSD. Порт devel/got и пакеты будут удалены. Разработка переносимой версии got продолжится без изменений. Создано новое зеркало исходного кода OpenBSD, развёрнутое при помощи Got в сервисе GotHub.
+https://www.opennet.ru/opennews/art.shtml?num=67029</description>
     </item>
     
     <item>
