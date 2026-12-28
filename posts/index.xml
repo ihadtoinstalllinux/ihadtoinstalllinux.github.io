@@ -6,15 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:37:40 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Dec 2026 18:37:44 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>В базовый состав OpenBSD принята система управления версиями Got</title>
+      <title>Выпуск Rust 1.101. Альтернатива VirtualBox, формальный верификатор и ускоритель HTTP на Rust</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Mon, 28 Dec 2026 17:37:40 +0500</pubDate>
+      <pubDate>Mon, 28 Dec 2026 18:37:44 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Разработчики проекта OpenBSD перенесли систему управления версиями Got (Game of Trees) в основной состав OpenBSD. Порт devel/got и пакеты будут удалены. Разработка переносимой версии got продолжится без изменений. Создано новое зеркало исходного кода OpenBSD, развёрнутое при помощи Got в сервисе GotHub.
-https://www.opennet.ru/opennews/art.shtml?num=67029</description>
+      <description>Опубликован релиз языка программирования Rust 1.101.0, основанного проектом Mozilla, но ныне развиваемого под покровительством независимой некоммерческой организации Rust Foundation. Язык сфокусирован на безопасной работе с памятью и предоставляет средства для достижения высокого параллелизма выполнения заданий, при этом обходясь без использования сборщика мусора и runtime (runtime сводится к базовой инициализации и сопровождению стандартной библиотеки).
+https://www.opennet.ru/opennews/art.shtml?num=67010</description>
     </item>
     
     <item>
