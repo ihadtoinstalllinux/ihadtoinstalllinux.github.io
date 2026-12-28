@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Claude on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/claude/</link>
+    <description>Recent content in Claude on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 16:37:49 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/claude/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>В Claude Desktop выявлен скрытый модуль для отправки телеметрии</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Mon, 28 Dec 2026 16:37:49 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>В официальном приложении Claude Desktop выявлен недокументированный модуль, собирающий данные о системе и пользователе и скрыто передающий их на серверы компании Anthropic. Модуль включён в состав в виде зашифрованного бинарного файла &amp;ldquo;resources/umber-finch.bin&amp;rdquo;, который активируется по команде с сервера. Ключ для расшифровки данного файла отсутствует в составе приложения и передаётся сервером. После активации и расшифровки модуль выполняет 153 запроса к системе и на основании полученных данных отправляет обратно на сервер зашифрованный отчёт.</description>
+    </item>
+    
+  </channel>
+</rss>
