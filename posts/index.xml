@@ -6,14 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 15:37:38 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Oracle прекращает поддержку Solaris 10 и 11.3</title>
+      <title>Уязвимость в ядре Linux, позволяющая обратиться к сервису по IPv6 в обход пакетного фильтра</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Tue, 29 Dec 2026 14:37:27 +0500</pubDate>
+      <pubDate>Tue, 29 Dec 2026 15:37:38 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>В январе 2027 года истекает время сопровождения веток Solaris 10 и 11.3. Указанные ветки будут переведены на стадию &amp;ldquo;sustaining support&amp;rdquo;, которая подразумевает оставление доступа к уже выпущенным обновлениям, но прекращение публикации новых обновлений. Поддержка будет сохранена только для ветки Solaris 11.4, обновления для которой обещают формировать до 2037 года. В 2026 году SRU-обновления (Support Repository Update) для ветки Solaris 11.4 стали публиковать два раза в квартал, а не раз месяц как в прошлые годы.</description>
+      <description>В подсистеме NetFilter ядра Linux выявлена вторая за месяц уязвимость (CVE-2026-157642), позволяющая обойти блокировку IPv6-трафика на уровне пакетного фильтра и установить соединение с IPv6-сервисом, заблокированным на межсетевом экране. Уязвимости присвоено кодовое имя BunkerBuster. В качестве демонстрации показано как можно через отправку специальным образом фрагментированного пакета подключиться к SSH-серверу, внешний доступ к которому запрещён правилами ip6tables, при условии, что правила допускают прохождение запросов ICMPv6 и трафика уже установленных соединений. Работа эксплоита подтверждена в Ubuntu 24.</description>
     </item>
     
     <item>
