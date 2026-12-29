@@ -6,14 +6,14 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:37:37 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 14:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Набор системных руководств Linux man-pages остался без сопровождения</title>
+      <title>Oracle прекращает поддержку Solaris 10 и 11.3</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Tue, 29 Dec 2026 13:37:37 +0500</pubDate>
+      <pubDate>Tue, 29 Dec 2026 14:37:27 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Алехандро Коломар (Alejandro Colomar) объявил о прекращении сопровождения проекта Linux man-pages на неопределённый срок из-за отсутствия финансирования. Проект развивает системные руководства, документирующие программные интерфейсы ядра Linux и стандартной Си-библиотеки. Алехандро также прекратил работу над пакетом shadow-utils, в котором развиваются компоненты для хранения паролей в /etc/shadow и утилиты управления учётными данными пользователей, такие как useradd, userdel, usermod, su и login. После ухода Алехандро у проекта shadow-utils остаётся ещё три сопровождающих, но Алехандро был наиболее активным из них.</description>
+      <description>В январе 2027 года истекает время сопровождения веток Solaris 10 и 11.3. Указанные ветки будут переведены на стадию &amp;ldquo;sustaining support&amp;rdquo;, которая подразумевает оставление доступа к уже выпущенным обновлениям, но прекращение публикации новых обновлений. Поддержка будет сохранена только для ветки Solaris 11.4, обновления для которой обещают формировать до 2037 года. В 2026 году SRU-обновления (Support Repository Update) для ветки Solaris 11.4 стали публиковать два раза в квартал, а не раз месяц как в прошлые годы.</description>
     </item>
     
     <item>

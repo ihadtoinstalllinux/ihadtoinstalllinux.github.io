@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Solaris on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/solaris/</link>
+    <description>Recent content in Solaris on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 29 Dec 2026 14:37:27 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/solaris/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Oracle прекращает поддержку Solaris 10 и 11.3</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Tue, 29 Dec 2026 14:37:27 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>В январе 2027 года истекает время сопровождения веток Solaris 10 и 11.3. Указанные ветки будут переведены на стадию &amp;ldquo;sustaining support&amp;rdquo;, которая подразумевает оставление доступа к уже выпущенным обновлениям, но прекращение публикации новых обновлений. Поддержка будет сохранена только для ветки Solaris 11.4, обновления для которой обещают формировать до 2037 года. В 2026 году SRU-обновления (Support Repository Update) для ветки Solaris 11.4 стали публиковать два раза в квартал, а не раз месяц как в прошлые годы.</description>
+    </item>
+    
+  </channel>
+</rss>
