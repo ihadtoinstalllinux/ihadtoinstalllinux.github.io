@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:37:38 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 01:37:44 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Уязвимость в ядре Linux, позволяющая обратиться к сервису по IPv6 в обход пакетного фильтра</title>
+      <title>Утечка кода AI-моделей Gemini 4 Hydrogen и Carbon, а также ключа к Gemini API</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Tue, 29 Dec 2026 15:37:38 +0500</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:37:44 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>В подсистеме NetFilter ядра Linux выявлена вторая за месяц уязвимость (CVE-2026-157642), позволяющая обойти блокировку IPv6-трафика на уровне пакетного фильтра и установить соединение с IPv6-сервисом, заблокированным на межсетевом экране. Уязвимости присвоено кодовое имя BunkerBuster. В качестве демонстрации показано как можно через отправку специальным образом фрагментированного пакета подключиться к SSH-серверу, внешний доступ к которому запрещён правилами ip6tables, при условии, что правила допускают прохождение запросов ICMPv6 и трафика уже установленных соединений. Работа эксплоита подтверждена в Ubuntu 24.</description>
+      <description>Компания Google сообщила об инциденте, в результате которого атакующие получили доступ к тестовому облачному окружению, в котором были размещены AI-модели семейства Gemini. Атака была совершена с использованием учётных данных сотрудника Google и привела к копированию кода моделей Gemini 4 Hydrogen и Gemini 4 Carbon. Следов модификации моделей, а также утечки находящихся в разработке будущих поколений моделей, данных для обучения, пользовательских данных и информации о клиентах не выявлено.
+https://www.opennet.ru/opennews/art.shtml?num=67036</description>
     </item>
     
     <item>
