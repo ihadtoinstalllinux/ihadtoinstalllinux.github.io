@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ConfusedTCP on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/confusedtcp/</link>
+    <description>Recent content in ConfusedTCP on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 31 Dec 2026 02:37:25 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/confusedtcp/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ConfusedTCP - удалённо эксплуатируемая уязвимость в TCP-стеке ядра Linux</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Thu, 31 Dec 2026 02:37:25 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>В TCP-стеке ядра Linux выявлена уязвимость (CVE-2026-157840), получившая кодовое имя ConfusedTCP и позволяющая через отправку определённых сетевых пакетов удалённо вызвать аварийную остановку работы ядра или потенциально добиться удалённого выполнения кода с правами ядра. Уязвимость затрагивает только системы, в которых одновременно включена поддержка IPv4 и IPv6, а также имеется сервис, принимающий соединения на TCP-порт по IPv6, или применяется туннель L2TP. Прототип эксплоита для удалённого выполнения кода пока работоспособен только в лабораторных условиях для атаки на систему с конкретной сборкой ядра (6.</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -154,14 +154,14 @@
 
 <article class="post-entry"> 
   <header class="entry-header">
-    <h2>Выпуск композитного сервера Niri 26.12, использующего Wayland
+    <h2>ConfusedTCP - удалённо эксплуатируемая уязвимость в TCP-стеке ядра Linux
     </h2>
   </header>
   <section class="entry-content">
-    <p>После восьми месяцев разработки опубликован выпуск композитного сервера Niri 26.12, реализующего метод мозаичной (tiling) компоновки в стиле GNOME-расширения PaperWM, в котором окна группируются в бесконечно прокручиваемую на экране ленту. Открытие нового окна приводит к расширению ленты, а ранее добавленные окна не меняют свой размер. Проект базируется на использовании протокола Wayland, но позволяет запускать приложения X11 при помощи DDX-сервера Xwayland. Код проекта написан на языке Rust и распространяется под лицензией GPLv3. Пакеты формируются для Fedora, NixOS , Arch Linux и FreeBSD....</p>
+    <p>В TCP-стеке ядра Linux выявлена уязвимость (CVE-2026-157840), получившая кодовое имя ConfusedTCP и позволяющая через отправку определённых сетевых пакетов удалённо вызвать аварийную остановку работы ядра или потенциально добиться удалённого выполнения кода с правами ядра. Уязвимость затрагивает только системы, в которых одновременно включена поддержка IPv4 и IPv6, а также имеется сервис, принимающий соединения на TCP-порт по IPv6, или применяется туннель L2TP. Прототип эксплоита для удалённого выполнения кода пока работоспособен только в лабораторных условиях для атаки на систему с конкретной сборкой ядра (6....</p>
   </section>
-  <footer class="entry-footer"><span title='2026-12-30 22:37:52 +0500 +05'>December 30, 2026</span>&nbsp;·&nbsp;ihadtoinstalllinux</footer>
-  <a class="entry-link" aria-label="post link to Выпуск композитного сервера Niri 26.12, использующего Wayland" href="https://ihadtoinstalllinux.github.io/posts/news/"></a>
+  <footer class="entry-footer"><span title='2026-12-31 02:37:25 +0500 +05'>December 31, 2026</span>&nbsp;·&nbsp;ihadtoinstalllinux</footer>
+  <a class="entry-link" aria-label="post link to ConfusedTCP - удалённо эксплуатируемая уязвимость в TCP-стеке ядра Linux" href="https://ihadtoinstalllinux.github.io/posts/news/"></a>
 </article>
 
 <article class="post-entry"> 
