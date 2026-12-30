@@ -6,14 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:38:13 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 20:37:43 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Уязвимость в Glibc, позволяющая получить права root через манипуляции с кодировкой UTF-7</title>
+      <title>Google задействует постквантовые криптоалгоритмы в Android 12 и более новых выпусках</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Wed, 30 Dec 2026 13:38:13 +0500</pubDate>
+      <pubDate>Wed, 30 Dec 2026 20:37:43 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Раскрыты сведения об уязвимости (CVE-2026-136270) в стандартной Си-библиотеке Glibc, позволяющей локальному пользователю получить права root в системе через выставление специально оформленной переменной окружения OUTPUT_CHARSET перед запуском программ с флагом suid root. Проблема присутствует во всех версиях Glibc, выпущенных с 2000 года, но для работы подготовленного эксплоита требуется как минимум версия Glibc 2.32 (2020 год). Возможность эксплуатации уязвимости продемонстрирована в Debian 11-13, Ubuntu Desktop 20.04-26.04, Amazon Linux 2023, RHEL 8-9, Fedora Workstation 45, Arch Linux и openSUSE Leap 15.</description>
+      <description>Компания Google анонсировала добавление в старые ветки Android поддержки алгоритмов шифрования, стойких к подбору на квантовых компьютерах. В выпусках, начиная с Android 12, будут учтены рекомендации по переходу на постквантовые криптоалгоритмы и ограничено использование потенциально ненадёжных классических алгоритмов на базе эллиптических кривых. Изменения будут реализованы в форме системных обновлений, доставляемых через Google Play.
+https://www.opennet.ru/opennews/art.shtml?num=67042</description>
     </item>
     
     <item>
