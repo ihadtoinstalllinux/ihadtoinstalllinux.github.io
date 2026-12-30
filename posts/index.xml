@@ -6,15 +6,14 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:37:43 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 22:37:52 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Google задействует постквантовые криптоалгоритмы в Android 12 и более новых выпусках</title>
+      <title>Выпуск композитного сервера Niri 26.12, использующего Wayland</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Wed, 30 Dec 2026 20:37:43 +0500</pubDate>
+      <pubDate>Wed, 30 Dec 2026 22:37:52 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Компания Google анонсировала добавление в старые ветки Android поддержки алгоритмов шифрования, стойких к подбору на квантовых компьютерах. В выпусках, начиная с Android 12, будут учтены рекомендации по переходу на постквантовые криптоалгоритмы и ограничено использование потенциально ненадёжных классических алгоритмов на базе эллиптических кривых. Изменения будут реализованы в форме системных обновлений, доставляемых через Google Play.
-https://www.opennet.ru/opennews/art.shtml?num=67042</description>
+      <description>После восьми месяцев разработки опубликован выпуск композитного сервера Niri 26.12, реализующего метод мозаичной (tiling) компоновки в стиле GNOME-расширения PaperWM, в котором окна группируются в бесконечно прокручиваемую на экране ленту. Открытие нового окна приводит к расширению ленты, а ранее добавленные окна не меняют свой размер. Проект базируется на использовании протокола Wayland, но позволяет запускать приложения X11 при помощи DDX-сервера Xwayland. Код проекта написан на языке Rust и распространяется под лицензией GPLv3. Пакеты формируются для Fedora, NixOS , Arch Linux и FreeBSD.</description>
     </item>
     
     <item>
