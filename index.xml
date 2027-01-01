@@ -6,15 +6,15 @@
     <description>Recent content on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:37:55 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 20:38:07 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Доступен дистрибутив EndeavourOS 26.12</title>
+      <title>Уязвимости в Vim и Emacs, приводящие к выполнению кода при открытии вредоносных файлов</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Fri, 01 Jan 2027 14:37:55 +0500</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:38:07 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Представлен выпуск дистрибутива EndeavourOS 26.12 &amp;ldquo;Triton&amp;rdquo;, продолжающего развитие проекта Antergos и нацеленного на предоставление возможности без лишних усложнений установить Arch Linux с выбранным рабочим столом. Начинка среды рабочего стола соответствует исходной поставке выбранного проекта. Размер установочного образа 3.9 ГБ (x86_64).
-https://www.opennet.ru/opennews/art.shtml?num=67047</description>
+      <description>В текстовом редакторе Vim выявлена уязвимость (CVE-2026-160591), приводящая к выполнению кода при открытии специально оформленного файла. Для эксплуатации достаточно просто отрыть файл в редакторе, без необходимости осуществления каких-либо действий.
+https://www.opennet.ru/opennews/art.shtml?num=67053</description>
     </item>
     
     <item>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Emacs on iHADtoinstalllinux</title>
+    <link>https://ihadtoinstalllinux.github.io/tags/emacs/</link>
+    <description>Recent content in Emacs on iHADtoinstalllinux</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 Jan 2027 20:38:07 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/tags/emacs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Уязвимости в Vim и Emacs, приводящие к выполнению кода при открытии вредоносных файлов</title>
+      <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
+      <pubDate>Fri, 01 Jan 2027 20:38:07 +0500</pubDate>
+      
+      <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
+      <description>В текстовом редакторе Vim выявлена уязвимость (CVE-2026-160591), приводящая к выполнению кода при открытии специально оформленного файла. Для эксплуатации достаточно просто отрыть файл в редакторе, без необходимости осуществления каких-либо действий.
+https://www.opennet.ru/opennews/art.shtml?num=67053</description>
+    </item>
+    
+  </channel>
+</rss>
