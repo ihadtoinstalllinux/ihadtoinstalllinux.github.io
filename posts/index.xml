@@ -6,15 +6,15 @@
     <description>Recent content in Posts on iHADtoinstalllinux</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:37:35 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 02 Jan 2027 14:37:21 +0500</lastBuildDate><atom:link href="https://ihadtoinstalllinux.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Выпуск музыкального проигрывателя DeaDBeeF 1.11.0</title>
+      <title>Выпуск кластерной ФС Lustre 2.18</title>
       <link>https://ihadtoinstalllinux.github.io/posts/news/</link>
-      <pubDate>Sat, 02 Jan 2027 13:37:35 +0500</pubDate>
+      <pubDate>Sat, 02 Jan 2027 14:37:21 +0500</pubDate>
       
       <guid>https://ihadtoinstalllinux.github.io/posts/news/</guid>
-      <description>Представлен релиз музыкального плеера DeaDBeeF 1.11.0. Плеер написан на языке Си и может работать с минимальным набором зависимостей. Код распространяется под лицензией Zlib. Интерфейс построен с использованием библиотек AppKitten и GTK, поддерживает вкладки и может расширяться через виджеты и плагины. С ноября проект перешёл на активное использование AI при разработке.
-https://www.opennet.ru/opennews/art.shtml?num=67058</description>
+      <description>После года разработки опубликован релиз кластерной файловой системы Lustre 2.18, используемой в большей части крупнейших Linux-кластеров, содержащих десятки тысяч узлов. Ключевыми компонентами Lustre являются серверы обработки и хранения метаданных (MDS), управляющие серверы (MGS), серверы хранения объектов (OSS), хранилище объектов (OST, поддерживается работа поверх ext4 и ZFS) и клиенты. Код проекта распространяется под лицензией GPLv2.
+https://www.opennet.ru/opennews/art.shtml?num=67060</description>
     </item>
     
     <item>
